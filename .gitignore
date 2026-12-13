@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+# Models & data cache
+smell_data/
+*.joblib
+*.pkl
+
+# Virtual env
+venv/
+.env/
+.venv/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+smell_data/*.pkl
+smell_data/model.joblib
+smell_data/

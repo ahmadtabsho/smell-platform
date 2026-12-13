@@ -1,0 +1,4 @@
+Sample,Ensemble Prediction,Ensemble Confidence,random_forest_pred,gradient_boosting_pred,svm_pred,logistic_regression_pred,knn_pred,random_forest_conf,gradient_boosting_conf,svm_conf,logistic_regression_conf,knn_conf,True Label,Match
+1,allspice,1.0,allspice,allspice,allspice,allspice,allspice,1.0,0.999999933455515,0.5895321091501551,0.9318873262987163,1.0,allspice,True
+2,allspice,1.0,allspice,allspice,allspice,allspice,allspice,1.0,0.9999999579989796,0.7728880298056944,0.8628453156867528,1.0,allspice,True
+3,allspice,1.0,allspice,allspice,allspice,allspice,allspice,1.0,0.9999999603896822,0.7387500733391296,0.7630403029543517,1.0,allspice,True
